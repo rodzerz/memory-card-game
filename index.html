@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🧠 Memory Game</h1>
+
+    <div class="controls">
+        <select id="level">
+            <option value="easy">Easy (2x2)</option>
+            <option value="medium">Medium (3x4)</option>
+            <option value="hard">Hard (4x5)</option>
+        </select>
+
+        <button onclick="startGame()">Start</button>
+        <button onclick="toggleTheme()">🌙 / ☀️</button>
+
+        <div id="stats">
+            <span id="timer">⏱ 0s</span>
+            <span id="moves">🖱 0</span>
+        </div>
+    </div>
+
+    <div id="game-board"></div>
+
+    <div class="highscores">
+        <h3>🏆 Best Times</h3>
+        <ul>
+            <li>Easy: <span id="best-easy">—</span></li>
+            <li>Medium: <span id="best-medium">—</span></li>
+            <li>Hard: <span id="best-hard">—</span></li>
+        </ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
